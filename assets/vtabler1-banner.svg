@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+  <title id="title">V-tableR1 — Anchored Reasoning on Tables</title>
+  <desc id="desc">Auditable table coordinates flow through a visual critic into process-guided policy optimization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06141A"/><stop offset="0.52" stop-color="#092A2B"/><stop offset="1" stop-color="#0B1632"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="0.55" stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <linearGradient id="anchor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE047"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#CFFAFE" stroke-opacity="0.045"/></pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1400" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1400" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1190" cy="30" r="240" fill="#22D3EE" opacity="0.055"/><circle cx="210" cy="390" r="230" fill="#14B8A6" opacity="0.09"/>
+  <g transform="translate(84 64)" font-family="Inter,Segoe UI,sans-serif">
+    <rect width="132" height="32" rx="16" fill="#5EEAD4" opacity="0.12"/><text x="66" y="22" text-anchor="middle" fill="#99F6E4" font-size="13" font-weight="800" letter-spacing="1.8">EMNLP 2026</text>
+    <text x="0" y="112" fill="url(#brand)" font-size="78" font-weight="900" letter-spacing="-2">V-tableR1</text>
+    <text x="3" y="160" fill="#F0FDFA" font-size="29" font-weight="750">Anchored Reasoning on Tables</text>
+    <text x="3" y="199" fill="#9CC6C5" font-size="18">Bridging the verifiability gap in multimodal reinforcement learning</text>
+  </g>
+  <g transform="translate(805 46)" font-family="Inter,Segoe UI,sans-serif">
+    <g opacity="0.92">
+      <rect x="0" y="16" width="270" height="224" rx="18" fill="#0B2228" stroke="#3B7A7E" stroke-width="2"/>
+      <path d="M0 64H270M0 108H270M0 152H270M0 196H270M68 16V240M136 16V240M204 16V240" stroke="#5A9497" stroke-opacity="0.55"/>
+      <rect x="136" y="108" width="68" height="44" fill="url(#anchor)" opacity="0.23"/>
+      <rect x="137" y="109" width="66" height="42" fill="none" stroke="url(#anchor)" stroke-width="3" filter="url(#glow)"/>
+      <text x="170" y="136" text-anchor="middle" fill="#FFF7C2" font-size="13" font-weight="800">75</text>
+      <text x="135" y="272" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="800">&lt;cell: Row 3, Col 3&gt;</text>
+    </g>
+    <path d="M292 128H360" stroke="#22D3EE" stroke-width="4" filter="url(#glow)"/><path d="M350 119L363 128 350 137" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(372 61)">
+      <rect width="154" height="72" rx="20" fill="#102737" stroke="#818CF8" stroke-width="2"/>
+      <text x="77" y="30" text-anchor="middle" fill="#E0E7FF" font-size="15" font-weight="800">CRITIC VLM</text>
+      <text x="77" y="52" text-anchor="middle" fill="#A5B4FC" font-size="12">anchor fidelity</text>
+      <rect y="100" width="154" height="72" rx="20" fill="#132D2B" stroke="#5EEAD4" stroke-width="2"/>
+      <text x="77" y="130" text-anchor="middle" fill="#CCFBF1" font-size="16" font-weight="850">PGPO</text>
+      <text x="77" y="152" text-anchor="middle" fill="#99F6E4" font-size="12">process-guided RL</text>
+      <path d="M77 72V100" stroke="#8BD8CE" stroke-width="3"/><path d="M70 91L77 101 84 91" fill="none" stroke="#8BD8CE" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1398" height="358" rx="27" fill="none" stroke="#CCFBF1" stroke-opacity="0.13" stroke-width="2"/>
+</svg>
